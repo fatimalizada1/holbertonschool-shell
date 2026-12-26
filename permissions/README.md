@@ -1,3 +1,3 @@
 # I/O Redirections and Filters
 
-Scripts for Holberton Shell I/O redirection and filtering tasks.
+Shell scripts for I/O redirection and filtering tasks.
